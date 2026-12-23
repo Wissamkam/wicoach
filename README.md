@@ -7,6 +7,12 @@ Application locale de suivi sportif et de nutrition, avec un coach IA.
 - Lecture des tickets de caisse pour suivre le budget et le « placard »
 - Suivi du poids, photos de progression et bilan du jour
 
+![Écran « Aujourd'hui » de Wicoach](docs/aujourdhui.png)
+
+![Écran « Séance » avec la démonstration d'un exercice](docs/seance.png)
+
+*Captures avec des données d'exemple.*
+
 ## Technique
 
 - Interface en JavaScript, HTML et CSS, sans framework
