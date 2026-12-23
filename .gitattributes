@@ -1,2 +1,4 @@
-# pages de test : hors des statistiques de langages
+# statistiques de langages : sans les pages de test
 coach/dev/** linguist-vendored
+*.js linguist-detectable
+*.py linguist-detectable
