@@ -1,0 +1,5 @@
+# données personnelles : jamais dans Git
+coach/donnees/
+coach/photos-exos/
+.DS_Store
+__pycache__/
